@@ -1,47 +1,183 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MINDSPARK Solutions</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #0f172a;
-            color: white;
-            text-align: center;
-            padding: 60px 20px;
-        }
-        h1 {
-            color: #38bdf8;
-            font-size: 42px;
-        }
-        p {
-            font-size: 20px;
-        }
-        button {
-            background: #38bdf8;
-            color: #0f172a;
-            padding: 15px 30px;
-            border: none;
-            border-radius: 8px;
-            cursor: pointer;
-            font-size: 16px;
-        }
-    </style>
-</head>
-<body>
-
-    <h1>MINDSPARK Solutions</h1>
-
-    <h2>Innovation. Technology. Possibilities.</h2>
-
-    <p>Building digital solutions for everyday problems.</p>
-
-    <button onclick="alert('Welcome to MINDSPARK Solutions!')">
-        Get Started
-    </button>
-
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MINDSPARK Solutions | Digital technology services</title>
+    <meta
+      name="description"
+      content="Explore MINDSPARK Solutions web development, custom software and workflow automation services."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="main.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="#home" aria-label="MINDSPARK Solutions home">
+          <svg width="49" height="42" viewBox="0 0 49 42" aria-hidden="true">
+            <path
+              fill="#287aff"
+              d="M0 39 8 4h7l10 19L39 4h7l-7 35h-8l4-19-12 16-10-18-5 21Z"
+            />
+            <path fill="#7aeaff" d="M26 0h10L22 17l3-9h-4Z" />
+          </svg>
+          <span>MINDSPARK<small>Solutions</small></span></a
+        >
+        <button aria-expanded="false" aria-controls="menu">Menu</button>
+        <nav id="menu">
+          <a href="#home">Home</a><a href="#about">About Us</a
+          ><a href="#services">Our Services</a><a href="#why">Why Choose Us</a
+          ><a href="#contact"
+            >Contact Us
+            <svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16">
+              <path
+                d="M2 14 14 2M3 2h11v11"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+              /></svg
+          ></a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section id="home">
+        <canvas aria-hidden="true"></canvas>
+        <div class="wrap hero">
+          <div class="label">Mindspark Solutions</div>
+          <h1>Innovation.<br />Technology.<br /><span>Possibilities.</span></h1>
+          <p>
+            We build websites, software and automation tools that solve everyday
+            business problems.
+          </p>
+          <div class="actions">
+            <a class="primary" href="#services">Explore Services <b>→</b></a
+            ><a href="#contact"
+              >Contact Us
+              <b
+                ><svg
+                  aria-hidden="true"
+                  width="15"
+                  height="15"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M2 14 14 2M3 2h11v11"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  /></svg></b
+            ></a>
+          </div>
+          <a class="scroll" href="#about"><i></i> Scroll to explore</a>
+        </div>
+      </section>
+      <section id="about">
+        <div class="wrap split">
+          <div>
+            <div class="label">About Us</div>
+            <h2>Technology for<br />everyday work.</h2>
+          </div>
+          <p>
+            At MINDSPARK Solutions, we start with a task that takes too much
+            time or causes confusion. We work with your team to understand each
+            step, then design a simpler way to get it done.
+          </p>
+        </div>
+      </section>
+      <section id="services">
+        <div class="wrap">
+          <div class="label">Our Services</div>
+          <h2>What we build</h2>
+          <div class="cards">
+            <article>
+              <svg viewBox="0 0 32 32">
+                <rect x="2" y="4" width="28" height="24" rx="4" />
+                <path d="M2 11h28M7 8h2m3 0h2M11 16l-4 4 4 4m10-8 4 4-4 4" />
+              </svg>
+              <h3>Web development</h3>
+              <p>
+                Responsive websites that help visitors find your services and
+                get in touch from any device.
+              </p>
+            </article>
+            <article>
+              <svg viewBox="0 0 32 32">
+                <path
+                  d="M16 2 30 10 16 18 2 10Z M2 16l14 8 14-8M2 22l14 8 14-8"
+                />
+              </svg>
+              <h3>Custom software</h3>
+              <p>
+                Dashboards and business apps that bring scattered records and
+                tasks into one place.
+              </p>
+            </article>
+            <article>
+              <svg viewBox="0 0 32 32">
+                <path d="M18 2 5 19h10l-1 11 13-17H17Z" />
+              </svg>
+              <h3>Workflow automation</h3>
+              <p>
+                Connections between your existing tools that handle repetitive
+                work like data entry and reminders.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="why">
+        <div class="wrap split">
+          <div>
+            <div class="label">Why Choose Us</div>
+            <h2>How we work<br />with you</h2>
+          </div>
+          <div class="steps">
+            <h3>01 &nbsp; A clear plan</h3>
+            <p>
+              We agree on the problem, priorities and scope before development
+              starts.
+            </p>
+            <h3>02 &nbsp; Early feedback</h3>
+            <p>
+              You see working versions along the way and can suggest changes
+              while we build.
+            </p>
+            <h3>03 &nbsp; A practical handover</h3>
+            <p>
+              We walk your team through the finished product so they know how to
+              use it.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="contact">
+        <div class="wrap">
+          <div class="label">Contact Us</div>
+          <h2>What can we build for you?</h2>
+          <p>Tell us about your project or a problem you want to solve.</p>
+          <a class="primary" href="mailto:webspacemail1@gmail.com"
+            >webspacemail1@gmail.com
+            <b
+              ><svg
+                aria-hidden="true"
+                width="15"
+                height="15"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M2 14 14 2M3 2h11v11"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                /></svg></b
+          ></a>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap bar">
+      © MINDSPARK Solutions<a href="#home">Back to top &uarr;</a>
+    </footer>
+  </body>
 </html>
